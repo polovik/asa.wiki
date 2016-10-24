@@ -1,4 +1,4 @@
-Main board circuit diagram
+[Main board circuit diagram](https://github.com/polovik/asa/blob/master/schematic/for_wiki/main_board.sch.png)
 ![Main board circuit diagram](https://github.com/polovik/asa/blob/master/schematic/for_wiki/main_board.sch.png)
 The diagram may be divided on 3 blocks:
 * input buffer with amplifying (based on U1A) - used for amplify signal from LineOut port on PC's audio card
@@ -9,7 +9,7 @@ RV2 potentiometer also allows to adjust amplify factor, but for display presence
 RV3 and RV4 potentiometer's reduce measured voltage according to LineIn port specification.
 Diodes D3-D6 are used for protect LineIn port from incorrect adjustment.
 
-Power supply circuit diagram
+[Power supply circuit diagram](https://github.com/polovik/asa/blob/master/schematic/for_wiki/power_supply.png)
 [[https://github.com/polovik/asa/blob/master/schematic/for_wiki/power_supply.png|alt=Power supply circuit diagram]]
 This circuit diagram is obvious. I've assembled it just for fun.
 
