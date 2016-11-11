@@ -31,7 +31,9 @@ Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRA
 
     If you don't have oscilloscope, you may use any voltmeter which allow measure AC voltage. Just convert Ugen to RMS and monitor this value on voltmeter: **Urms = Upeak / √2**. Then write the Urms value in field "*****************".
 
-TODO and TODO
+4. Decide, what maximal amplitude of signal (Uosc) will be on each output of the oscilloscope. It depends on used sound card and protection circuit (diodes D3-D6) threshold. I choose Uosc=0.5V
+
+5. Using potentiometers RV3 and RV4 adjust the oscilloscope's output signal value up to Uosc (between ground and left/right channels on J2 connector). Depends on having equepment, use real oscilloscope or AC voltmeter for monitor Uosc.
 
 ### Software calibration
 
