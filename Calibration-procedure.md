@@ -23,7 +23,7 @@ Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRA
     E.g. power supply has output ±12V, therefore Ugen=10V
 2. Connect the device to "Line-out" connector, start the software, open form Calibration, select appropriate sound devices and press button "Calibrate". After that calibration signal (sine 50Hz maximal amplitude) is generated.
 
-    TODO Add screenshot of application's form "Calibration" - highlight button "Calibrate" and fields "Ugen" "Urms"
+    TODO Add screenshot of application's form "Calibration" - highlight button "Calibrate" and spinboxes "Ugen" "Urms"
 
 3. Using potentiometer RV1 adjust the tone generator amplify factor for get Ugen between points P1 and P2.
 
@@ -37,13 +37,15 @@ Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRA
 
 ### Software calibration
 
-TODO Add screenshot of application's form "Calibration" - highlight sliders and spinboxes
-
 1. Plug in J2 connector in "Line-In" port on sound card.
 
 2. Adjust input audio device volume level using slider "*****************". Measured signal's amplitude should be close to horizontal lines at level 1.0 and -1.0. 1.0 means maximal signal value without limiting.
 
+TODO Add GIF of application's form "Calibration" - highlight volume slider
+
 3. Unplug J1 connector. Move signals' lines to zero level using sliders "*****************". For zoom in oscilloscope view, press any control key (Shift, Ctrl or Alt) and wheel a mouse.
+
+TODO Add GIF of application's form "Calibration" - highlight offset sliders
 
 4. Plug in J1 connector and repeat from step 2. If you see, that slider "*****************" doesn't allow configure signal's amplitude properly, you may try to increase/decrease signal in the oscilloscope circuit with RV3 and RV4 potentiometers (see point 5 from previous section).
 
