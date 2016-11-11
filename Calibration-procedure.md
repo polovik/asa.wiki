@@ -39,14 +39,16 @@ Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRA
 
 TODO Add screenshot of application's form "Calibration" - highlight sliders and spinboxes
 
-6. Plug in
+1. Plug in
 
-7. Gain
+2. Gain
 
-8. Disconnect
+3. Disconnect
 
-9. Repeat from 7 or RV3 and RV4
+4. Repeat from 7 or RV3 and RV4
 
 ### Check calibration result
 
-10. Signature view - with open and P1-P2 connected 
+1. Signature view - with open and P1-P2 connected 
+
+TODO Add 2 screenshots of application's form "Analyze"
