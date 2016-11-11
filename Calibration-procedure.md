@@ -1,4 +1,4 @@
-[Block diagram of device](https://github.com/polovik/asa/blob/master/schematic/for_wiki/block_diagram.png)
+# [Block diagram of device](https://github.com/polovik/asa/blob/master/schematic/for_wiki/block_diagram.png)
 ![Block diagram of device](https://github.com/polovik/asa/blob/master/schematic/for_wiki/block_diagram.png)
 
 Brief annotation to the block diagram:
