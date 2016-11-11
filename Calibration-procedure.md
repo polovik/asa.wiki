@@ -23,7 +23,7 @@ Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRA
     E.g. power supply has output ±12V, therefore Ugen=10V
 2. Connect the device to "Line-out" connector, start the software, open form Calibration, select appropriate sound devices and press button "Calibrate". After that calibration signal (sine 50Hz maximal amplitude) is generated.
 
-    TODO Add screenshot of application's form "Calibration" - highlight button "Calibrate" and spinboxes "Ugen" "Urms"
+    ![Form "Calibration" before adjustment](https://github.com/polovik/asa/blob/master/wiki/calibration_hardware.png)
 
 3. Using potentiometer RV1 adjust the tone generator amplify factor for get Ugen between points P1 and P2.
 
@@ -41,17 +41,17 @@ Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRA
 
 2. Adjust input audio device volume level using slider "Capture device volume". Measured signal's amplitude should be close to horizontal lines at level 1.0 and -1.0. 1.0 means maximal signal value without limiting.
 
-TODO Add GIF of application's form "Calibration" - highlight volume slider
+    ![Device volume adjustment](https://github.com/polovik/asa/blob/master/wiki/calibration_adjust_volume.png)
 
 3. Unplug J1 connector. Move signals' lines to zero level using sliders "Input channels offsets". For zoom in oscilloscope view, press any control key (Shift, Ctrl or Alt) and wheel a mouse.
 
-TODO Add GIF of application's form "Calibration" - highlight offset sliders
+    ![Channels offsets adjustment](https://github.com/polovik/asa/blob/master/wiki/calibration_adjust_offsets.png)
 
 4. Plug in J1 connector and repeat from step 2. If you see, that slider "Capture device volume" doesn't allow configure signal's amplitude properly, you may try to increase/decrease signal in the oscilloscope circuit with RV3 and RV4 potentiometers (see point 5 from previous section).
 
 5. After successful calibration oscilloscope view should look like:
 
-TODO Add screenshot after successful calibration
+    ![Result of successful calibration](https://github.com/polovik/asa/blob/master/wiki/calibration_finished.png)
 
 ### Check calibration result
 
@@ -59,9 +59,8 @@ For check calibration result, you may look at signature view - open form "Analyz
 
 When connectors P1 and P2 aren't joined, a signature should look like line of 45°.
 
-TODO Add screenshot of application's form "Analyze"
+![Signature when P1 and P2 aren't joined](https://github.com/polovik/asa/blob/master/wiki/signature_unjoined.png)
 
 When connectors P1 and P2 are joined, a signature should look like line of 0° (close to zero horizontal line).
 
-TODO Add screenshot of application's form "Analyze"
-
+![Signature when P1 and P2 are joined](https://github.com/polovik/asa/blob/master/wiki/signature_joined.png)
