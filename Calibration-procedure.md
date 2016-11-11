@@ -35,8 +35,6 @@ Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRA
 
 5. Using potentiometers RV3 and RV4 adjust the oscilloscope's output signal value up to Uosc (between ground and left/right channels on J2 connector). Depends on having equipment, use real oscilloscope or AC voltmeter for monitor Uosc.
 
-TODO Add screenshot after successful calibration
-
 ### Software calibration
 
 TODO Add screenshot of application's form "Calibration" - highlight sliders and spinboxes
@@ -49,8 +47,19 @@ TODO Add screenshot of application's form "Calibration" - highlight sliders and 
 
 4. Plug in J1 connector and repeat from step 2. If you see, that slider "*****************" doesn't allow configure signal's amplitude properly, you may try to increase/decrease signal in the oscilloscope circuit with RV3 and RV4 potentiometers (see point 5 from previous section).
 
+5. After successful calibration oscilloscope view should look like:
+
+TODO Add screenshot after successful calibration
+
 ### Check calibration result
 
-1. Signature view - with open and P1-P2 connected 
+For check calibration result, you may look at signature view - open form "Analyze", set frequency to 50Hz, sine form signal, maximal amplitude.
 
-TODO Add 2 screenshots of application's form "Analyze"
+When connectors P1 and P2 aren't joined, a signature should look like line of 45°.
+
+TODO Add screenshot of application's form "Analyze"
+
+When connectors P1 and P2 are joined, a signature should look like line of 0° (close to zero horizontal line).
+
+TODO Add screenshot of application's form "Analyze"
+
