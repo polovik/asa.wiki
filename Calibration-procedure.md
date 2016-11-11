@@ -33,19 +33,19 @@ Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRA
 
 4. Decide, what maximal amplitude of signal (Uosc) will be on each output of the oscilloscope. It depends on used sound card and protection circuit (diodes D3-D6) threshold. I choose Uosc=0.5V
 
-5. Using potentiometers RV3 and RV4 adjust the oscilloscope's output signal value up to Uosc (between ground and left/right channels on J2 connector). Depends on having equepment, use real oscilloscope or AC voltmeter for monitor Uosc.
+5. Using potentiometers RV3 and RV4 adjust the oscilloscope's output signal value up to Uosc (between ground and left/right channels on J2 connector). Depends on having equipment, use real oscilloscope or AC voltmeter for monitor Uosc.
 
 ### Software calibration
 
 TODO Add screenshot of application's form "Calibration" - highlight sliders and spinboxes
 
-1. Plug in
+1. Plug in J2 connector in "Line-In" port on sound card.
 
-2. Gain
+2. Adjust input audio device volume level using slider "*****************". Measured signal's amplitude should be close to horizontal lines at level 1.0 and -1.0. 1.0 means maximal signal value without limiting.
 
-3. Disconnect
+3. Unplug J1 connector. Move signals' lines to zero level using sliders "*****************".
 
-4. Repeat from 7 or RV3 and RV4
+4. Plug in J1 connector and repeat from step 2. If you see, that slider "*****************" doesn't allow configure signal's amplitude properly, you may try to increase/decrease signal in the oscilloscope circuit with RV3 and RV4 potentiometers (see point 5 from previous section).
 
 ### Check calibration result
 
