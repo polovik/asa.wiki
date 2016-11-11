@@ -17,4 +17,14 @@ TODO ....
 
 Two way to calibrate: with oscilloscope or without oscilloscope but with voltmeter.
 
+# Calibration
+
+Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRATION FINISHED. SOUND CARD MAY BE DAMAGED!!! 
+
+1. Decide, what maximal amplitude of signal (Ugen) will be on output of the tone generator. It recommends to choose amplitude equal to power supply voltage minus 2V:
+**Ugen = Upower - 2V**
+E.g. power supply has output ±12V, therefore Ugen=10V
+
+2. 
+
 TODO and TODO
