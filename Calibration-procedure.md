@@ -15,16 +15,19 @@ Add screenshot of application's form "Calibration" - highlight sliders and spinb
 
 TODO ....
 
-Two way to calibrate: with oscilloscope or without oscilloscope but with voltmeter.
-
 # Calibration
 
 Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRATION FINISHED. SOUND CARD MAY BE DAMAGED!!! 
 
 1. Decide, what maximal amplitude of signal (Ugen) will be on output of the tone generator. It recommends to choose amplitude equal to power supply voltage minus 2V:
 **Ugen = Upower - 2V**
-E.g. power supply has output ±12V, therefore Ugen=10V
 
-2. 
+    E.g. power supply has output ±12V, therefore Ugen=10V
+2. Connect the device to "Line-out" connector, start the software, open form Calibration, select appropriate sound devices and press button "Calibrate". After that calibration signal (sine 50Hz maximal amplitude) is generated.
+3. Using potentiometer RV1 adjust the tone generator amplify factor for get Ugen between points P1 and P2.
+
+    If you have real oscilloscope - use it for monitor the signal amplitude. Then write the Ugen value in field "*****************".
+
+    If you don't have oscilloscope, you may use any voltmeter which allow measure AC voltage. Just convert Ugen to RMS and monitor this value on voltmeter: **Urms = Upeak / √2**. Then write the Urms value in field "*****************".
 
 TODO and TODO
