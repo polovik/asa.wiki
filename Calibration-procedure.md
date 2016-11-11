@@ -35,6 +35,8 @@ Attention: DO NOT CONNECT THE DEVICE TO LINE-IN CONNECTOR UNTIL HARDWARE CALIBRA
 
 5. Using potentiometers RV3 and RV4 adjust the oscilloscope's output signal value up to Uosc (between ground and left/right channels on J2 connector). Depends on having equipment, use real oscilloscope or AC voltmeter for monitor Uosc.
 
+TODO Add screenshot after successful calibration
+
 ### Software calibration
 
 TODO Add screenshot of application's form "Calibration" - highlight sliders and spinboxes
