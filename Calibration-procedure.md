@@ -43,7 +43,7 @@ TODO Add screenshot of application's form "Calibration" - highlight sliders and 
 
 2. Adjust input audio device volume level using slider "*****************". Measured signal's amplitude should be close to horizontal lines at level 1.0 and -1.0. 1.0 means maximal signal value without limiting.
 
-3. Unplug J1 connector. Move signals' lines to zero level using sliders "*****************".
+3. Unplug J1 connector. Move signals' lines to zero level using sliders "*****************". For zoom in oscilloscope view, press any control key (Shift, Ctrl or Alt) and wheel a mouse.
 
 4. Plug in J1 connector and repeat from step 2. If you see, that slider "*****************" doesn't allow configure signal's amplitude properly, you may try to increase/decrease signal in the oscilloscope circuit with RV3 and RV4 potentiometers (see point 5 from previous section).
 
